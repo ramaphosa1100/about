@@ -1,5 +1,5 @@
 # 💫 About Me:
-My name is AFETI-MORTI SETOR CYRIL<br><br>interests in Security,Networking,Cloud ,DevOps and Fibre<br>
+My name is <b>AFETI-MORTI SETOR CYRIL</b><br><br>interests in Security,Networking,Cloud ,DevOps and Fibre<br>
 
 
 ## 🌐 Socials:
